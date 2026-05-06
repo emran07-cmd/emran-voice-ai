@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMRAN Studios - AI Voice Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>EMRAN Studios Voice AI</h1>
+        <p>अपनी कहानी यहाँ लिखें और आवाज़ सुनें:</p>
+        
+        <textarea id="text-input" placeholder="एक समय की बात है, एक पुरानी हवेली में..."></textarea>
+        
+        <div class="controls">
+            <label>आवाज़ चुनें:</label>
+            <select id="voice-select"></select>
+            
+            <div class="range-group">
+                <label>स्पीड (Speed):</label>
+                <input type="range" id="rate" min="0.5" max="2" value="1" step="0.1">
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button id="speak-btn">आवाज़ जनरेट करें</button>
+            <button id="stop-btn">रोकें</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
